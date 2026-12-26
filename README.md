@@ -67,9 +67,9 @@ The platform integrates synthetic soldier and drone telemetry with contextual en
 ## Installation
 
 1. Clone the repository:
-   `git clone YOUR_GITHUB_REPOSITORY_URL`
+   `git clone https://github.com/Agalya0603/AI-Defence-Surveillance-System.git`
 2. Navigate to the project directory:
-   `cd AI_Defence_Surveillance_System`
+   `cd AI-Defence-Surveillance-System`
 3. Create a virtual environment:
    `python -m venv venv`
 4. Activate the environment:
@@ -125,3 +125,21 @@ Developed as an MCA academic research project.
 
 ## License
 Add an appropriate open-source license before publicly distributing this project.
+
+
+## Architecture Diagram
+
+```mermaid
+flowchart TD
+    A["Data Sources<br/>Synthetic Soldier and Drone Telemetry<br/>Open-Meteo and NASA FIRMS"]
+    B["Reliability-Aware Data Fusion"]
+    C["AI Analysis<br/>Anomaly Detection<br/>LangGraph Multi-Agent Workflow"]
+    D["Intelligence Layer<br/>Causal Reasoning<br/>Knowledge Graph<br/>Evidence Analysis"]
+    E["Digital Twin<br/>Counterfactual Simulation"]
+    F["Application Layer<br/>FastAPI | Streamlit | PWA"]
+    G["Human Review<br/>ADMIN and REVIEWER"]
+    H["Audit Logging"]
+
+    A --> B --> C --> D --> E --> F
+    F --> G --> H
+```
