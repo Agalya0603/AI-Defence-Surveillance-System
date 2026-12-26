@@ -1,4 +1,4 @@
-﻿# AI-Powered Autonomous Defence Surveillance and Soldier Assistance System
+# AI-Powered Autonomous Defence Surveillance and Soldier Assistance System
 
 ## Project Overview
 
@@ -129,17 +129,6 @@ Add an appropriate open-source license before publicly distributing this project
 
 ## Architecture Diagram
 
-```mermaid
-flowchart TD
-    A["Data Sources<br/>Synthetic Soldier and Drone Telemetry<br/>Open-Meteo and NASA FIRMS"]
-    B["Reliability-Aware Data Fusion"]
-    C["AI Analysis<br/>Anomaly Detection<br/>LangGraph Multi-Agent Workflow"]
-    D["Intelligence Layer<br/>Causal Reasoning<br/>Knowledge Graph<br/>Evidence Analysis"]
-    E["Digital Twin<br/>Counterfactual Simulation"]
-    F["Application Layer<br/>FastAPI | Streamlit | PWA"]
-    G["Human Review<br/>ADMIN and REVIEWER"]
-    H["Audit Logging"]
+![Project Architecture](docs/architecture.png)
 
-    A --> B --> C --> D --> E --> F
-    F --> G --> H
-```
+
