@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d6" for="edge" attr.name="analysis_status" attr.type="string" />
+  <key id="d5" for="edge" attr.name="relationship" attr.type="string" />
+  <key id="d4" for="node" attr.name="activity" attr.type="string" />
+  <key id="d3" for="node" attr.name="data_type" attr.type="string" />
+  <key id="d2" for="node" attr.name="source" attr.type="string" />
+  <key id="d1" for="node" attr.name="description" attr.type="string" />
+  <key id="d0" for="node" attr.name="node_type" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="SYSTEM">
+      <data key="d0">System</data>
+      <data key="d1">AI decision support platform</data>
+    </node>
+    <node id="WEATHER">
+      <data key="d0">Environmental Data</data>
+      <data key="d2">Open-Meteo</data>
+    </node>
+    <node id="NASA_FIRMS">
+      <data key="d0">Satellite Data</data>
+      <data key="d2">NASA FIRMS</data>
+    </node>
+    <node id="SIM_SOLDIER_001">
+      <data key="d0">Simulated Entity</data>
+      <data key="d3">simulated</data>
+      <data key="d4">MOVING</data>
+    </node>
+    <node id="SIM_DRONE_001">
+      <data key="d0">Simulated Entity</data>
+      <data key="d3">simulated</data>
+      <data key="d4">IDLE</data>
+    </node>
+    <node id="ANOMALY_ENGINE">
+      <data key="d0">Analysis Module</data>
+    </node>
+    <node id="CAUSAL_ENGINE">
+      <data key="d0">Analysis Module</data>
+    </node>
+    <node id="environmental_stress">
+      <data key="d0">Causal Variable</data>
+    </node>
+    <node id="telemetry_deviation">
+      <data key="d0">Causal Variable</data>
+    </node>
+    <node id="baseline_variability">
+      <data key="d0">Causal Variable</data>
+    </node>
+    <edge source="SYSTEM" target="WEATHER">
+      <data key="d5">collects</data>
+    </edge>
+    <edge source="SYSTEM" target="NASA_FIRMS">
+      <data key="d5">collects</data>
+    </edge>
+    <edge source="SYSTEM" target="CAUSAL_ENGINE">
+      <data key="d5">uses_analysis_module</data>
+    </edge>
+    <edge source="SYSTEM" target="ANOMALY_ENGINE">
+      <data key="d5">uses_analysis_module</data>
+    </edge>
+    <edge source="SIM_SOLDIER_001" target="SYSTEM">
+      <data key="d5">sends_simulated_telemetry</data>
+    </edge>
+    <edge source="SIM_SOLDIER_001" target="ANOMALY_ENGINE">
+      <data key="d5">analysed_by</data>
+      <data key="d6">NORMAL_PATTERN</data>
+    </edge>
+    <edge source="SIM_DRONE_001" target="SYSTEM">
+      <data key="d5">sends_simulated_telemetry</data>
+    </edge>
+    <edge source="SIM_DRONE_001" target="ANOMALY_ENGINE">
+      <data key="d5">analysed_by</data>
+      <data key="d6">NORMAL_PATTERN</data>
+    </edge>
+    <edge source="environmental_stress" target="telemetry_deviation">
+      <data key="d5">assumed_causal_relationship</data>
+    </edge>
+    <edge source="baseline_variability" target="environmental_stress">
+      <data key="d5">assumed_confounding_relationship</data>
+    </edge>
+    <edge source="baseline_variability" target="telemetry_deviation">
+      <data key="d5">assumed_confounding_relationship</data>
+    </edge>
+  </graph>
+</graphml>

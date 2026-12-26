@@ -1,0 +1,113 @@
+{
+    "directed": true,
+    "multigraph": false,
+    "graph": {},
+    "nodes": [
+        {
+            "node_type": "System",
+            "description": "AI decision support platform",
+            "id": "SYSTEM"
+        },
+        {
+            "node_type": "Environmental Data",
+            "source": "Open-Meteo",
+            "id": "WEATHER"
+        },
+        {
+            "node_type": "Satellite Data",
+            "source": "NASA FIRMS",
+            "id": "NASA_FIRMS"
+        },
+        {
+            "node_type": "Simulated Entity",
+            "data_type": "simulated",
+            "activity": "MOVING",
+            "id": "SIM_SOLDIER_001"
+        },
+        {
+            "node_type": "Simulated Entity",
+            "data_type": "simulated",
+            "activity": "IDLE",
+            "id": "SIM_DRONE_001"
+        },
+        {
+            "node_type": "Analysis Module",
+            "id": "ANOMALY_ENGINE"
+        },
+        {
+            "node_type": "Analysis Module",
+            "id": "CAUSAL_ENGINE"
+        },
+        {
+            "node_type": "Causal Variable",
+            "id": "environmental_stress"
+        },
+        {
+            "node_type": "Causal Variable",
+            "id": "telemetry_deviation"
+        },
+        {
+            "node_type": "Causal Variable",
+            "id": "baseline_variability"
+        }
+    ],
+    "edges": [
+        {
+            "relationship": "collects",
+            "source": "SYSTEM",
+            "target": "WEATHER"
+        },
+        {
+            "relationship": "collects",
+            "source": "SYSTEM",
+            "target": "NASA_FIRMS"
+        },
+        {
+            "relationship": "uses_analysis_module",
+            "source": "SYSTEM",
+            "target": "CAUSAL_ENGINE"
+        },
+        {
+            "relationship": "uses_analysis_module",
+            "source": "SYSTEM",
+            "target": "ANOMALY_ENGINE"
+        },
+        {
+            "relationship": "sends_simulated_telemetry",
+            "source": "SIM_SOLDIER_001",
+            "target": "SYSTEM"
+        },
+        {
+            "relationship": "analysed_by",
+            "analysis_status": "NORMAL_PATTERN",
+            "source": "SIM_SOLDIER_001",
+            "target": "ANOMALY_ENGINE"
+        },
+        {
+            "relationship": "sends_simulated_telemetry",
+            "source": "SIM_DRONE_001",
+            "target": "SYSTEM"
+        },
+        {
+            "relationship": "analysed_by",
+            "analysis_status": "NORMAL_PATTERN",
+            "source": "SIM_DRONE_001",
+            "target": "ANOMALY_ENGINE"
+        },
+        {
+            "relationship": "assumed_causal_relationship",
+            "source": "environmental_stress",
+            "target": "telemetry_deviation"
+        },
+        {
+            "relationship": "assumed_confounding_relationship",
+            "source": "baseline_variability",
+            "target": "environmental_stress"
+        },
+        {
+            "relationship": "assumed_confounding_relationship",
+            "source": "baseline_variability",
+            "target": "telemetry_deviation"
+        }
+    ]
+}

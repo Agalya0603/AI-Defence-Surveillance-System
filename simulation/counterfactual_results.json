@@ -1,0 +1,28 @@
+{
+    "module": "Counterfactual What-If Simulation",
+    "generated_at": "2026-12-23T15:38:30.565858+00:00",
+    "data_type": "Synthetic scenarios",
+    "sample_count": 1000,
+    "scenarios": {
+        "scenario_a": {
+            "name": "Normal Environmental Condition",
+            "environmental_stress": 0,
+            "mean_telemetry_deviation": -0.116
+        },
+        "scenario_b": {
+            "name": "Increased Environmental Stress",
+            "environmental_stress": 1,
+            "mean_telemetry_deviation": 1.999
+        }
+    },
+    "comparison": {
+        "mean_difference": 2.1151,
+        "interpretation": "Difference in average simulated telemetry deviation between the two scenarios."
+    },
+    "limitations": [
+        "Both scenarios use synthetic data.",
+        "The comparison depends on the assumed mathematical model.",
+        "Results are not real-world predictions.",
+        "This simulation does not establish actual causation."
+    ]
+}

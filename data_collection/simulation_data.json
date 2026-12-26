@@ -1,0 +1,22 @@
+{
+    "collection_source": "SYNTHETIC_SIMULATION",
+    "generated_at": "2026-12-23T16:29:58.357758+00:00",
+    "soldier_data": {
+        "entity_id": "SIM_SOLDIER_001",
+        "data_type": "simulated",
+        "latitude": 13.056873,
+        "longitude": 80.268314,
+        "activity": "MOVING",
+        "battery_percent": 55,
+        "timestamp": "2026-12-23T16:29:58.357758+00:00"
+    },
+    "drone_data": {
+        "entity_id": "SIM_DRONE_001",
+        "data_type": "simulated",
+        "altitude_m": 65.16,
+        "speed_kmh": 26.93,
+        "battery_percent": 68,
+        "status": "IDLE",
+        "timestamp": "2026-12-23T16:29:58.357758+00:00"
+    }
+}

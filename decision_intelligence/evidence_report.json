@@ -1,0 +1,124 @@
+{
+    "report_title": "Evidence-Based Decision Support Report",
+    "generated_at": "2026-12-23T16:52:17.620795+00:00",
+    "system_type": "Simulation-based analytical decision support",
+    "workflow_status": "COMPLETED",
+    "evidence_completeness_percent": 100.0,
+    "evidence_summary": {
+        "data_sources_reviewed": 4,
+        "anomaly_entities_analysed": 2,
+        "unusual_patterns_identified": [],
+        "causal_analysis_available": true,
+        "counterfactual_analysis_available": true,
+        "langgraph_status": "COMPLETED"
+    },
+    "reliability_reports": [
+        {
+            "source": "Open-Meteo",
+            "reliability_score": 100,
+            "status": "RELIABLE",
+            "record_count": 1,
+            "observation_available": true,
+            "issues": []
+        },
+        {
+            "source": "NASA FIRMS",
+            "reliability_score": null,
+            "status": "NO_OBSERVATIONS",
+            "record_count": 0,
+            "observation_available": false,
+            "issues": [
+                "No observations returned; reliability cannot be assessed"
+            ]
+        },
+        {
+            "source": "Simulated Soldier",
+            "reliability_score": 100,
+            "status": "RELIABLE",
+            "record_count": 1,
+            "observation_available": true,
+            "issues": []
+        },
+        {
+            "source": "Simulated Drone",
+            "reliability_score": 100,
+            "status": "RELIABLE",
+            "record_count": 1,
+            "observation_available": true,
+            "issues": []
+        }
+    ],
+    "anomaly_results": [
+        {
+            "entity_id": "SIM_SOLDIER_001",
+            "analysis_status": "NORMAL_PATTERN",
+            "anomaly_score": 0.0135,
+            "analysis_type": "Synthetic telemetry anomaly detection"
+        },
+        {
+            "entity_id": "SIM_DRONE_001",
+            "analysis_status": "NORMAL_PATTERN",
+            "anomaly_score": 0.0208,
+            "analysis_type": "Synthetic telemetry anomaly detection"
+        }
+    ],
+    "causal_analysis": {
+        "module": "Causal Reasoning",
+        "framework": "DoWhy",
+        "generated_at": "2026-12-23T15:36:48.825427+00:00",
+        "data_type": "Synthetic experimental scenarios",
+        "sample_count": 1000,
+        "treatment": "environmental_stress",
+        "outcome": "telemetry_deviation",
+        "confounder": "baseline_variability",
+        "estimated_causal_effect": 1.9598,
+        "interpretation": "Estimated effect of changing the simulated environmental stress variable on telemetry deviation.",
+        "assumptions": [
+            "The causal graph represents the assumed relationships.",
+            "The synthetic data follows the defined generation process.",
+            "The estimate is not evidence of real-world causation."
+        ]
+    },
+    "counterfactual_analysis": {
+        "module": "Counterfactual What-If Simulation",
+        "generated_at": "2026-12-23T15:38:30.565858+00:00",
+        "data_type": "Synthetic scenarios",
+        "sample_count": 1000,
+        "scenarios": {
+            "scenario_a": {
+                "name": "Normal Environmental Condition",
+                "environmental_stress": 0,
+                "mean_telemetry_deviation": -0.116
+            },
+            "scenario_b": {
+                "name": "Increased Environmental Stress",
+                "environmental_stress": 1,
+                "mean_telemetry_deviation": 1.999
+            }
+        },
+        "comparison": {
+            "mean_difference": 2.1151,
+            "interpretation": "Difference in average simulated telemetry deviation between the two scenarios."
+        },
+        "limitations": [
+            "Both scenarios use synthetic data.",
+            "The comparison depends on the assumed mathematical model.",
+            "Results are not real-world predictions.",
+            "This simulation does not establish actual causation."
+        ]
+    },
+    "limitations": [
+        "Soldier and drone telemetry are synthetic.",
+        "Anomaly labels indicate statistical outliers only.",
+        "NASA FIRMS and Open-Meteo provide public environmental data.",
+        "Causal estimates depend on assumed synthetic relationships.",
+        "Counterfactual results are simulated scenario comparisons.",
+        "Evidence completeness is not model accuracy or confidence.",
+        "Human review is required before interpreting findings."
+    ],
+    "human_review": {
+        "required": true,
+        "review_status": "PENDING",
+        "final_decision": "NOT_YET_REVIEWED"
+    }
+}

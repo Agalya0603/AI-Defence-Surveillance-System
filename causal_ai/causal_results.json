@@ -1,0 +1,17 @@
+{
+    "module": "Causal Reasoning",
+    "framework": "DoWhy",
+    "generated_at": "2026-12-23T15:36:48.825427+00:00",
+    "data_type": "Synthetic experimental scenarios",
+    "sample_count": 1000,
+    "treatment": "environmental_stress",
+    "outcome": "telemetry_deviation",
+    "confounder": "baseline_variability",
+    "estimated_causal_effect": 1.9598,
+    "interpretation": "Estimated effect of changing the simulated environmental stress variable on telemetry deviation.",
+    "assumptions": [
+        "The causal graph represents the assumed relationships.",
+        "The synthetic data follows the defined generation process.",
+        "The estimate is not evidence of real-world causation."
+    ]
+}

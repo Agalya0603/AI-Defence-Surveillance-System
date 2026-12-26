@@ -1,0 +1,39 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# API keys and environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Database
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# SQLite temporary files
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+
+# Local backup files
+*_before_*
+
+# Temporary development notes
+dashboard/review_import.txt

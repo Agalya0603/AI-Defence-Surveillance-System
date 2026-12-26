@@ -1,0 +1,14 @@
+﻿{
+  "id": "/",
+  "name": "Defence Intelligence and Surveillance Platform",
+  "short_name": "Defence AI",
+  "description": "AI-powered defence surveillance research and simulation platform",
+  "start_url": "/pwa/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#07111f",
+  "theme_color": "#0b1728",
+  "categories": ["productivity", "utilities"],
+  "icons": []
+}

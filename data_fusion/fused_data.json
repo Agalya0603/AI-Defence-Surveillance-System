@@ -1,0 +1,74 @@
+{
+    "system": "AI Defence Surveillance and Soldier Assistance System",
+    "generated_at": "2026-12-23T16:29:58.368493+00:00",
+    "data_sources": {
+        "weather": {
+            "source": "Open-Meteo",
+            "latitude": 13.0827,
+            "longitude": 80.2707,
+            "observation_time": "2026-12-23T16:15",
+            "temperature_c": 25.6,
+            "humidity_percent": 65,
+            "precipitation_mm": 0.0,
+            "wind_speed_kmh": 11.0,
+            "wind_direction_degrees": 19,
+            "retrieved_at": "2026-12-23T16:29:56.211254+00:00",
+            "data_status": "success"
+        },
+        "nasa_satellite": [],
+        "soldier_simulation": {
+            "entity_id": "SIM_SOLDIER_001",
+            "data_type": "simulated",
+            "latitude": 13.056873,
+            "longitude": 80.268314,
+            "activity": "MOVING",
+            "battery_percent": 55,
+            "timestamp": "2026-12-23T16:29:58.357758+00:00"
+        },
+        "drone_simulation": {
+            "entity_id": "SIM_DRONE_001",
+            "data_type": "simulated",
+            "altitude_m": 65.16,
+            "speed_kmh": 26.93,
+            "battery_percent": 68,
+            "status": "IDLE",
+            "timestamp": "2026-12-23T16:29:58.357758+00:00"
+        }
+    },
+    "reliability_reports": [
+        {
+            "source": "Open-Meteo",
+            "reliability_score": 100,
+            "status": "RELIABLE",
+            "record_count": 1,
+            "observation_available": true,
+            "issues": []
+        },
+        {
+            "source": "NASA FIRMS",
+            "reliability_score": null,
+            "status": "NO_OBSERVATIONS",
+            "record_count": 0,
+            "observation_available": false,
+            "issues": [
+                "No observations returned; reliability cannot be assessed"
+            ]
+        },
+        {
+            "source": "Simulated Soldier",
+            "reliability_score": 100,
+            "status": "RELIABLE",
+            "record_count": 1,
+            "observation_available": true,
+            "issues": []
+        },
+        {
+            "source": "Simulated Drone",
+            "reliability_score": 100,
+            "status": "RELIABLE",
+            "record_count": 1,
+            "observation_available": true,
+            "issues": []
+        }
+    ]
+}

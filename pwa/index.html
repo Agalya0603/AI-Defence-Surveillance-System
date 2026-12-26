@@ -1,0 +1,250 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1424">
+    <meta name="description" content="AI-powered Defence Intelligence Research Platform">
+    <title>Defence Intelligence | Research Platform</title>
+    <link rel="manifest" href="/pwa/manifest.json">
+    <link rel="stylesheet" href="/pwa/style.css">
+</head>
+<body>
+
+    <div id="connection-status" class="connection-status">
+        Checking connection...
+    </div>
+
+    <main class="app-shell">
+
+        <section id="login-screen" class="login-layout">
+
+            <div class="brand-panel">
+                <div class="brand-mark">DI</div>
+
+                <p class="eyebrow">RESEARCH & TECHNOLOGY PLATFORM</p>
+
+                <h1>DEFENCE<br>INTELLIGENCE<br>& SURVEILLANCE</h1>
+
+                <p class="brand-description">
+                    AI-powered analytical decision support,
+                    reliability-aware data fusion and digital twin simulation.
+                </p>
+
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <span>01</span>
+                        <div>
+                            <strong>Multi-Agent Intelligence</strong>
+                            <small>Adaptive analytical workflow</small>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <span>02</span>
+                        <div>
+                            <strong>Causal Intelligence</strong>
+                            <small>Evidence-based scenario analysis</small>
+                        </div>
+                    </div>
+
+                    <div class="feature-item">
+                        <span>03</span>
+                        <div>
+                            <strong>Digital Twin Simulation</strong>
+                            <small>Interactive simulation environment</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="login-panel">
+                <div class="login-card">
+                    <p class="eyebrow">SECURE ACCESS</p>
+                    <h2>Welcome Back</h2>
+                    <p class="muted">Sign in to access the intelligence platform.</p>
+
+                    <form id="login-form">
+                        <label for="username">Username</label>
+                        <input
+                            type="text"
+                            id="username"
+                            name="username"
+                            placeholder="Enter your username"
+                            autocomplete="username"
+                            required
+                        >
+
+                        <label for="password">Password</label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                        <button type="submit" id="login-button">
+                            Sign In
+                        </button>
+
+                        <p id="login-message" class="message" role="status"></p>
+                    </form>
+
+                    <p class="security-note">
+                        Protected access · Role-based authentication
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="dashboard-screen" class="dashboard-screen hidden">
+
+            <header class="topbar">
+                <div>
+                    <p class="eyebrow">INTEGRATED INTELLIGENCE PLATFORM</p>
+                    <h2>COMMAND CENTRE</h2>
+                </div>
+
+                <div class="user-section">
+                    <span id="user-role">USER</span>
+                    <strong id="display-username">User</strong>
+                    <button id="logout-button" class="secondary-button">
+                        Logout
+                    </button>
+                </div>
+            </header>
+
+            <section class="welcome-section">
+                <p class="eyebrow">DEFENCE INTELLIGENCE | RESEARCH PLATFORM</p>
+                <h1>Surveillance Analytics & Soldier Assistance</h1>
+                <p class="muted">
+                    Reliability-aware analysis and simulation-based decision support.
+                </p>
+            </section>
+
+            <section class="metrics-grid">
+                <article class="metric-card">
+                    <span>PLATFORM STATUS</span>
+                    <strong id="platform-status">Connected</strong>
+                </article>
+
+                <article class="metric-card">
+                    <span>USER ROLE</span>
+                    <strong id="dashboard-role">-</strong>
+                </article>
+
+                <article class="metric-card">
+                    <span>NETWORK MODE</span>
+                    <strong id="network-mode">Online</strong>
+                </article>
+            </section>
+
+            <section class="module-section sync-section">
+                <p class="eyebrow">OFFLINE FIRST | DATA MANAGEMENT</p>
+                <h2>Offline Synchronization Status</h2>
+                <p class="muted">
+                    Local event storage and server synchronization monitoring.
+                </p>
+
+                <div class="metrics-grid sync-grid">
+                    <article class="metric-card">
+                        <span>TOTAL LOCAL EVENTS</span>
+                        <strong id="total-offline-events">0</strong>
+                    </article>
+
+                    <article class="metric-card">
+                        <span>PENDING EVENTS</span>
+                        <strong id="pending-offline-events">0</strong>
+                    </article>
+
+                    <article class="metric-card">
+                        <span>SYNCED EVENTS</span>
+                        <strong id="synced-offline-events">0</strong>
+                    </article>
+
+                    <article class="metric-card">
+                        <span>LAST SYNC STATUS</span>
+                        <strong id="last-sync-status">NOT STARTED</strong>
+                    </article>
+                </div>
+
+                <p class="muted" id="last-sync-time">
+                    Last synchronization: Not available
+                </p>
+
+                <button id="refresh-sync-status" class="secondary-button">
+                    Refresh Sync Status
+                </button>
+            </section>
+
+            <section class="module-section">
+                <p class="eyebrow">INTELLIGENCE MODULES</p>
+                <h2>Platform Overview</h2>
+
+                <div class="module-grid">
+                    <article class="module-card">
+                        <span>01</span>
+                        <h3>Data Collection</h3>
+                        <p>Environmental and simulated telemetry sources.</p>
+                    </article>
+
+                    <article class="module-card">
+                        <span>02</span>
+                        <h3>Reliability-Aware Fusion</h3>
+                        <p>Data quality, source reliability and uncertainty.</p>
+                    </article>
+
+                    <article class="module-card">
+                        <span>03</span>
+                        <h3>Anomaly Analysis</h3>
+                        <p>Identification of unusual simulated patterns.</p>
+                    </article>
+
+                    <article class="module-card">
+                        <span>04</span>
+                        <h3>Multi-Agent AI</h3>
+                        <p>Coordinated analytical processing.</p>
+                    </article>
+
+                    <article class="module-card">
+                        <span>05</span>
+                        <h3>Causal Reasoning</h3>
+                        <p>Analysis of possible contributing factors.</p>
+                    </article>
+
+                    <article class="module-card">
+                        <span>06</span>
+                        <h3>Knowledge Graph</h3>
+                        <p>Relationships between evidence and entities.</p>
+                    </article>
+
+                    <article class="module-card">
+                        <span>07</span>
+                        <h3>Counterfactual Simulation</h3>
+                        <p>Comparison of alternative simulated conditions.</p>
+                    </article>
+
+                    <article class="module-card">
+                        <span>08</span>
+                        <h3>Digital Twin</h3>
+                        <p>Interactive virtual simulation environment.</p>
+                    </article>
+                </div>
+            </section>
+
+            <footer class="disclaimer">
+                Academic Research Prototype · Simulation Environment ·
+                Human Review Required
+            </footer>
+
+        </section>
+
+    </main>
+
+    <script src="/offline/storage.js"></script>
+    <script src="/pwa/app.js"></script>
+</body>
+</html>

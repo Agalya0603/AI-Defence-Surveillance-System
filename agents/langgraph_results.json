@@ -1,0 +1,62 @@
+{
+    "generated_at": "2026-12-23T16:51:52.695933+00:00",
+    "workflow_engine": "LangGraph",
+    "workflow_status": "COMPLETED",
+    "decision_support": {
+        "collection_status": "COMPLETED",
+        "reliability_status": "AVAILABLE_WITH_SOURCE_STATUS",
+        "anomaly_status": "COMPLETED",
+        "reliability_reports": [
+            {
+                "source": "Open-Meteo",
+                "score": 100,
+                "status": "RELIABLE",
+                "observations_available": true
+            },
+            {
+                "source": "NASA FIRMS",
+                "score": null,
+                "status": "NO_OBSERVATIONS",
+                "observations_available": false
+            },
+            {
+                "source": "Simulated Soldier",
+                "score": 100,
+                "status": "RELIABLE",
+                "observations_available": true
+            },
+            {
+                "source": "Simulated Drone",
+                "score": 100,
+                "status": "RELIABLE",
+                "observations_available": true
+            }
+        ],
+        "anomaly_results": [
+            {
+                "entity_id": "SIM_SOLDIER_001",
+                "analysis_status": "NORMAL_PATTERN",
+                "anomaly_score": 0.0135,
+                "analysis_type": "Synthetic telemetry anomaly detection"
+            },
+            {
+                "entity_id": "SIM_DRONE_001",
+                "analysis_status": "NORMAL_PATTERN",
+                "anomaly_score": 0.0208,
+                "analysis_type": "Synthetic telemetry anomaly detection"
+            }
+        ],
+        "unusual_entities_requiring_review": [],
+        "sources_without_observations": [
+            "NASA FIRMS"
+        ],
+        "review_required": true,
+        "limitations": [
+            "Soldier and drone telemetry are synthetic.",
+            "Anomaly labels indicate statistical outliers only.",
+            "Public environmental data is not defence intelligence.",
+            "Missing observations do not indicate source failure.",
+            "Human review is required before interpreting results."
+        ]
+    }
+}
